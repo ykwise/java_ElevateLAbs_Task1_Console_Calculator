@@ -21,15 +21,15 @@ public class Calculator {
         return a / b;
     }
 
-    // Read a double safely
+    
     private static double readDouble(Scanner sc, String prompt) {
         while (true) {
             System.out.print(prompt);
             if (sc.hasNextDouble()) {
                 return sc.nextDouble();
             } else {
-                System.out.println(" → Enter a valid number.");
-                sc.next(); // discard invalid input
+                System.out.println("  Enter a valid number.");
+                sc.next(); 
             }
         }
     }

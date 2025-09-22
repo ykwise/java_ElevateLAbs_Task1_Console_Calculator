@@ -15,20 +15,7 @@ The calculator handles invalid input gracefully and prevents division by zero er
 
 ---
 
-## Screenshots
 
-### Calculator Menu
-![Menu Screenshot](screenshots/menu.png)  
-
-### Addition Example
-![Addition Screenshot](screenshots/addition.png)  
-
-### Division Example (Preventing Zero Division)
-![Division Screenshot](screenshots/division.png)  
-
-> Replace the image paths with your actual screenshot files.
-
----
 
 ## How to Run
 1. Open the project in **Eclipse IDE**.
@@ -41,7 +28,7 @@ The calculator handles invalid input gracefully and prevents division by zero er
 ## Code Structure
 - `Calculator.java` – Main program containing all methods for operations and menu.
 - `README.md` – Project documentation.
-- `screenshots/` – Folder containing images for README.
+- `screenshots/` – Folder containing images .
 
 ---
 
